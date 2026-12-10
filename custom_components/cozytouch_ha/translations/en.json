@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cozytouch account",
+        "description": "Your Cozytouch (or Thermor, Sauter) app credentials.",
+        "data": {
+          "username": "Email",
+          "password": "Password",
+          "server": "Server"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Credentials to renew",
+        "description": "The account {username} was refused repeatedly. Enter its password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid credentials.",
+      "cannot_connect": "Cannot connect, try again later.",
+      "no_devices": "No supported water heater on this account."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Credentials updated."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "heating": {
+        "name": "Heating"
+      },
+      "absence_mode": {
+        "name": "Absence mode"
+      },
+      "boost_mode": {
+        "name": "Boost mode"
+      },
+      "manual_mode": {
+        "name": "Manual mode"
+      }
+    },
+    "sensor": {
+      "middle_water_temperature": {
+        "name": "Water temperature (middle of tank)"
+      },
+      "bottom_tank_water_temperature": {
+        "name": "Water temperature (bottom of tank)"
+      },
+      "control_water_target_temperature": {
+        "name": "Control target temperature"
+      },
+      "remaining_hot_water": {
+        "name": "Remaining hot water"
+      },
+      "v40": {
+        "name": "Water volume at 40 °C"
+      },
+      "shower_remaining": {
+        "name": "Showers remaining"
+      },
+      "expected_showers": {
+        "name": "Expected showers"
+      },
+      "power": {
+        "name": "Electric power"
+      },
+      "heat_pump_operating_time": {
+        "name": "Heat pump operating time"
+      },
+      "booster_operating_time": {
+        "name": "Electric booster operating time"
+      },
+      "energy": {
+        "name": "Energy consumed"
+      }
+    },
+    "number": {
+      "target_temperature": {
+        "name": "Target temperature"
+      },
+      "expected_showers_set": {
+        "name": "Expected number of showers"
+      }
+    }
+  }
+}

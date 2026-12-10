@@ -1,0 +1,16 @@
+# HA jetable pour développer l'intégration. Interface sur http://localhost:8124
+#   docker compose up -d      démarrer
+#   docker compose logs -f    suivre les logs
+#   docker compose restart    recharger l'intégration après une modification
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: ha-cozytouch-dev
+    ports:
+      - "8124:8123"
+    environment:
+      TZ: Europe/Paris
+    volumes:
+      - ./.ha-config:/config
+      - ./custom_components/cozytouch_ha:/config/custom_components/cozytouch_ha
+    restart: "no"

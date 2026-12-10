@@ -1,0 +1,12 @@
+{
+  "domain": "cozytouch_ha",
+  "name": "Cozytouch (chauffe-eau)",
+  "codeowners": ["@atocqueville"],
+  "config_flow": true,
+  "documentation": "https://github.com/atocqueville/cozytouch-ha",
+  "issue_tracker": "https://github.com/atocqueville/cozytouch-ha/issues",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": ["pyoverkiz>=2.3.2"],
+  "version": "0.1.0"
+}

@@ -1,0 +1,19 @@
+[project]
+name = "cozytouch-ha"
+version = "0.1.0"
+description = "Intégration Home Assistant pour les chauffe-eau Atlantic / Thermor connectés à Cozytouch (API Overkiz), avec une authentification qui tient dans la durée"
+requires-python = ">=3.12"
+dependencies = [
+    "pyoverkiz>=2.3.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"

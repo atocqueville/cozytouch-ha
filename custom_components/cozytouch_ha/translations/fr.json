@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Compte Cozytouch",
+        "description": "Les identifiants de l'application Cozytouch (ou Thermor, Sauter).",
+        "data": {
+          "username": "Adresse e-mail",
+          "password": "Mot de passe",
+          "server": "Serveur"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Identifiants à renouveler",
+        "description": "Le compte {username} est refusé de façon répétée. Saisissez son mot de passe.",
+        "data": {
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Identifiants refusés.",
+      "cannot_connect": "Connexion impossible, réessayez plus tard.",
+      "no_devices": "Aucun chauffe-eau pris en charge sur ce compte."
+    },
+    "abort": {
+      "already_configured": "Ce compte est déjà configuré.",
+      "reauth_successful": "Identifiants mis à jour."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "heating": {
+        "name": "Chauffe"
+      },
+      "absence_mode": {
+        "name": "Mode absence"
+      },
+      "boost_mode": {
+        "name": "Mode boost"
+      },
+      "manual_mode": {
+        "name": "Mode manuel"
+      }
+    },
+    "sensor": {
+      "middle_water_temperature": {
+        "name": "Température de l'eau (milieu de cuve)"
+      },
+      "bottom_tank_water_temperature": {
+        "name": "Température de l'eau (bas de cuve)"
+      },
+      "control_water_target_temperature": {
+        "name": "Consigne de régulation"
+      },
+      "remaining_hot_water": {
+        "name": "Eau chaude restante"
+      },
+      "v40": {
+        "name": "Volume d'eau équivalent à 40 °C"
+      },
+      "shower_remaining": {
+        "name": "Douches restantes"
+      },
+      "expected_showers": {
+        "name": "Douches attendues"
+      },
+      "power": {
+        "name": "Puissance électrique"
+      },
+      "heat_pump_operating_time": {
+        "name": "Durée de fonctionnement de la pompe à chaleur"
+      },
+      "booster_operating_time": {
+        "name": "Durée de fonctionnement de l'appoint électrique"
+      },
+      "energy": {
+        "name": "Énergie consommée"
+      }
+    },
+    "number": {
+      "target_temperature": {
+        "name": "Température cible"
+      },
+      "expected_showers_set": {
+        "name": "Nombre de douches attendues"
+      }
+    }
+  }
+}
