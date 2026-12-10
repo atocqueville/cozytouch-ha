@@ -37,8 +37,6 @@ class CozytouchConfigFlow(ConfigFlow, domain=DOMAIN):
             return "invalid_auth", 0
         except ServiceUnavailable:
             return "cannot_connect", 0
-        finally:
-            await client.close()
         return None, len(devices)
 
     async def async_step_user(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:

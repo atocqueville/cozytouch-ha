@@ -49,11 +49,11 @@ class CozytouchWaterHeater(CozytouchEntity, WaterHeaterEntity):
         return float(self.state_value(OverkizState.CORE_MAXIMAL_TEMPERATURE_MANUAL_MODE) or 65)
 
     @property
-    def current_temperature(self) -> float | None:
+    def native_current_temperature(self) -> float | None:
         return self.state_value(OverkizState.MODBUSLINK_MIDDLE_WATER_TEMPERATURE)
 
     @property
-    def target_temperature(self) -> float | None:
+    def native_target_temperature(self) -> float | None:
         return self.state_value(OverkizState.CORE_WATER_TARGET_TEMPERATURE)
 
     @property

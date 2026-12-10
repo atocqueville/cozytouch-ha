@@ -57,7 +57,4 @@ async def async_setup_entry(hass: HomeAssistant, entry: CozytouchConfigEntry) ->
 
 
 async def async_unload_entry(hass: HomeAssistant, entry: CozytouchConfigEntry) -> bool:
-    unloaded = await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
-    if unloaded:
-        await entry.runtime_data.coordinator.client.close()
-    return unloaded
+    return await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
